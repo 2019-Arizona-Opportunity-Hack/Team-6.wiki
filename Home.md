@@ -3,7 +3,7 @@ Welcome to the Team-6 wiki for Real Time Steam:
 ## **Common Export/Import Format**
 ### How easy is it to export/import the data within your system as a CSV? 
 
-### (Note: Common data format (CSV) so that it can be easily exported and imported Why CSV? Single most popular database in the world, ensures portability between other systems)
+(Note: Common data format (CSV) so that it can be easily exported and imported Why CSV? Single most popular database in the world, ensures portability between other systems)
 ## **Scope of Solution**
 ### How big an impact will your solution have on the community?
 ### 1. Scale of the problem?
